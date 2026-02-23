@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Courier New", Courier, monospace;
+}
+
+body {
+  background-color: #fceea7;
+  color: #1a1a1a;
+  font-family: var(--font-sans);
+  background-image: radial-gradient(#d3c582 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Retro utilities */
+.retro-box {
+  background-color: #fffcfc;
+  border: 4px solid #1a1a1a;
+  box-shadow: 6px 6px 0px 0px #1a1a1a;
+}
+
+.retro-button {
+  background-color: #ff90e8;
+  border: 4px solid #1a1a1a;
+  box-shadow: 4px 4px 0px 0px #1a1a1a;
+  transform: translate(0, 0);
+  transition: all 0.1s ease;
+}
+
+.retro-button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px #1a1a1a;
+}
+
+.retro-button:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px 0px #1a1a1a;
+}
